@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--=====================================================================================-->
+<!--WARNING: This file is auto-generated. Do not edit manually!-->
+<!--Update the file in 'src' directory and do a prebuild to regenerate this file.-->
+<!--=====================================================================================-->
+
+<!--Copyright 2026 The MathWorks, Inc.-->
+
+<rsccat xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="1.0" locale="en" product="sdrpluginbase" xsi:noNamespaceSchemaLocation="../../resources/schema/msgcat.xsd">
+  <message>
+    <entry key="StopGapErrorIfMsg">
+            An error occurred in the SDR driver library.
+        </entry>
+    <entry key="UnsupportedPlatform">
+            Code generation of the SDR System objects are not supported on this platform.
+        </entry>
+    <entry key="RequiredCtorArg">
+            Must specify {0} in constructor arguments when using codegen.
+        </entry>
+  </message>
+</rsccat>

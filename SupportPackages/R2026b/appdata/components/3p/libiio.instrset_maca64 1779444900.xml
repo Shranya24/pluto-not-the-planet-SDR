@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<componentData>
+  <component>
+    <componentBaseName>3p/libiio.instrset</componentBaseName>
+    <componentFileName>3p/libiio.instrset_maca64_1779444900.zip</componentFileName>
+    <componentName>3p/libiio.instrset_maca64</componentName>
+    <componentVersion>1779444900</componentVersion>
+    <contentType>maca64</contentType>
+    <demo>0</demo>
+    <doc>0</doc>
+    <doc_build>0</doc_build>
+    <doc_search>0</doc_search>
+    <gpu>0</gpu>
+    <instrDisplayName>Library for interfacing with IIO devices</instrDisplayName>
+    <instrLicenseUrl>https://raw.githubusercontent.com/analogdevicesinc/libiio/v0.25/COPYING.txt</instrLicenseUrl>
+    <instrset>1</instrset>
+    <locale/>
+    <locationId>1</locationId>
+    <numFiles>1</numFiles>
+    <platformList>
+      <platform>maca64</platform>
+    </platformList>
+    <releaseFamily>R2026b</releaseFamily>
+    <size>709</size>
+    <type/>
+    <uncompressedBytes>895</uncompressedBytes>
+  </component>
+</componentData>

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--=====================================================================================-->
+<!--WARNING: This file is auto-generated. Do not edit manually!-->
+<!--Update the file in 'src' directory and do a prebuild to regenerate this file.-->
+<!--=====================================================================================-->
+
+<!--Copyright 2026 The MathWorks, Inc.-->
+
+<rsccat xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="1.0" locale="en" product="plutoradio" xsi:noNamespaceSchemaLocation="../../resources/schema/msgcat.xsd">
+  <message>
+    <entry key="FirmwareIncompatible" context="warning">
+            ADALM-PLUTO radio with serial number ''{0}'' has firmware version "{1}". You can continue using version "{1}", with the understanding that this release of the support package was tested with version "{2}".
+            If you experience unexpected behavior while using version "{1}", we recommend installing version "{2}".
+            To switch the firmware version to "{2}", {3} then click {4} to start the Hardware Setup App.
+        </entry>
+    <entry key="Here">
+            here
+        </entry>
+    <entry key="Unknown">
+            Unknown
+        </entry>
+    <entry key="StopSimulation">
+            ensure that the simulation is stopped,
+        </entry>
+    <entry key="ReleaseSysObj">
+            release the System object,
+        </entry>
+    <entry key="OutOfRangeFrequency" context="error"><![CDATA[
+            Specified center frequency is outside factory default range.
+            To assign the center frequency to {0}, release the radio and click
+            {1}. For more information, see
+            <a href="matlab:helpview('comm','configureplutoradio_ref')">help configurePlutoRadio</a>.
+        ]]></entry>
+    <entry key="RealInput"><![CDATA[
+            Input X must be complex. PlutoSDR is optimized for I/Q (complex) signals. See <a href="matlab:helpview('comm','pluto_tx_real_input')">documentation</a> for more information.
+        ]]></entry>
+  </message>
+</rsccat>

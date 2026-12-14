@@ -1,0 +1,32 @@
+{
+    "sdrrx":
+    {
+        "inputs":
+        [
+            {"name":"DeviceName" ,"kind":"required","type":"choices = {'Pluto','FMCOMMS5','AD936x'}"},
+            {"name":"RadioID" ,"kind":"namevalue","type":"char"},
+            {"name":"CenterFrequency" ,"kind":"namevalue","type":["numeric","scalar"]},
+            {"name":"ChannelMapping" ,"kind":"namevalue","type":"numeric"},
+            {"name":"GainSource" ,"kind":"namevalue","type":"choices = {'AGC Slow Attack','AGC Fast Attack','Manual'}"},
+            {"name":"Gain" ,"kind":"namevalue","type":["numeric","scalar"]},
+            {"name":"BasebandSampleRate" ,"kind":"namevalue","type":["numeric","scalar"]},
+            {"name":"OutputDataType" ,"kind":"namevalue","type":"choices = {'int16','single','double'}"},
+            {"name":"SamplesPerFrame" ,"kind":"namevalue","type":["numeric",">=0"]},
+            {"name":"EnableBurstMode" ,"kind":"namevalue","type":["logical", "scalar"]},
+            {"name":"ShowAdvancedProperties" ,"kind":"namevalue","type":["logical", "scalar"]},
+            {"name":"NumFramesInBurst" , "kind":"namevalue", "type":["numeric",">=0"]}
+]
+},
+"sdrtx":
+{
+    "inputs":
+    [
+        {"name":"DeviceName" ,"kind":"required","type":"choices = {'Pluto','FMCOMMS5','AD936x'}"},
+        {"name":"RadioID" ,"kind":"namevalue","type":"char"},
+        {"name":"CenterFrequency" ,"kind":"namevalue","type":["numeric","scalar"]},
+        {"name":"ChannelMapping" ,"kind":"namevalue","type":"numeric"},
+        {"name":"ShowAdvancedProperties" ,"kind":"namevalue","type":["logical","scalar"]},
+        {"name":"BasebandSampleRate" ,"kind":"namevalue","type":["numeric","scalar"]}
+    ]
+}
+}

@@ -1,0 +1,1 @@
+installLocation = /Users/shranyathakur/Documents/MATLAB/SupportPackages/R2026b/3P.instrset/plutosdrfw.instrset

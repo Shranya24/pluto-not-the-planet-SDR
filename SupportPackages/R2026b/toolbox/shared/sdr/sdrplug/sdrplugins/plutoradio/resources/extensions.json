@@ -1,0 +1,16 @@
+{
+    "mw": {
+        "addons": {
+            "identifier": "PLUTO",
+            "previewImage": "screenshot_16x12.png",
+            "setup": "plutoradio.internal.openHSA",
+            "gettingStarted": {
+                "externalDocumentationUrl": "https://www.mathworks.com/help/comm/getting-started-with-communications-system-toolbox-support-package-for-pluto-radio.html"
+            },
+            "provider": {
+                "name": "MathWorks",
+                "icon": "matlabLogoUI"
+            }
+        }
+    }
+}

@@ -1,0 +1,5 @@
+By installing support packages, you will have installed the software below which may contain open source software that may be under the terms of the General Public License (GPL)
+
+Analog Devices AD936x Filter Wizard: https://raw.githubusercontent.com/analogdevicesinc/ad936x-filter-wizard/baf2990995cce46e7ad888998769fac9d461eb96/LICENSE
+Library for interfacing with IIO devices: https://raw.githubusercontent.com/analogdevicesinc/libiio/v0.25/COPYING.txt
+PlutoSDR Firmware: https://github.com/analogdevicesinc/plutosdr-fw/blob/master/LICENSE.md

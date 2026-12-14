@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--=====================================================================================-->
+<!--WARNING: This file is auto-generated. Do not edit manually!-->
+<!--Update the file in 'src' directory and do a prebuild to regenerate this file.-->
+<!--=====================================================================================-->
+
+<!--Copyright 2026 The MathWorks, Inc.-->
+
+<rsccat xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="1.0" locale="en" product="commonSDR" xsi:noNamespaceSchemaLocation="../../resources/schema/msgcat.xsd">
+  <message>
+    <entry key="NoDevice">No Device found ...\n</entry>
+    <entry key="CheckSDRConnection">Checking radio connections ...\n</entry>
+    <entry key="InvalidRTLStatusType">"StatusType" value must be "RxAvailable" for RTL-SDR.\n</entry>
+    <entry key="InvalidStatusTypeAddress">"SDRType" value must be "USRP" or "PLUTO" or "RTLSDR".\n</entry>
+    <entry key="InvalidUSRPAddress">"Address" must be a string in dotted-quad format, for example, '192.168.10.2', or \n an uppercase alphanumeric string, for example, 'ECR04ZDBT' for USRP radio.\n</entry>
+    <entry key="InvalidPlutoAddress"><![CDATA["Address" must be a string in the format 'usb:<Number>' for pluto radio, for example, 'usb:0'.\n]]></entry>
+    <entry key="InvalidRTLAddress"><![CDATA["Address" must be a string in the format '<Number>' for RTL-SDR, for example, '0'.\n]]></entry>
+    <entry key="NoUSRPInstall">Unable to find Communications Toolbox Support Package for USRP Radio. To install the support package, see {0}.\n</entry>
+    <entry key="NoPLUTOInstall">Unable to find Communications Toolbox Support Package for ADALM-PLUTO Radio. To install the support package, see {0}.\n</entry>
+    <entry key="NoRTLInstall">Unable to find Communications Toolbox Support Package for RTL-SDR Radio. To install the support package, see {0}.\n</entry>
+    <entry key="NICnotConfigured">Device at {0} is not responding. The subnet value of host network interface must match the device subnet value. To configure the host network interface, {1} \n</entry>
+  </message>
+</rsccat>

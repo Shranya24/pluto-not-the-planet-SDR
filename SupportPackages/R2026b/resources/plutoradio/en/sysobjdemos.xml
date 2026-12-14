@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--=====================================================================================-->
+<!--WARNING: This file is auto-generated. Do not edit manually!-->
+<!--Update the file in 'src' directory and do a prebuild to regenerate this file.-->
+<!--=====================================================================================-->
+
+<!--Copyright 2026 The MathWorks, Inc.-->
+
+<rsccat xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="1.0" locale="en" product="plutoradio" xsi:noNamespaceSchemaLocation="../../resources/schema/msgcat.xsd">
+  <message>
+    <entry key="PlutoRadioNotFound">No available Pluto SDR found. Skipping main loop.</entry>
+  </message>
+</rsccat>

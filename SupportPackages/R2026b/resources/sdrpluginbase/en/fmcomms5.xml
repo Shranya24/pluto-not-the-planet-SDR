@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--=====================================================================================-->
+<!--WARNING: This file is auto-generated. Do not edit manually!-->
+<!--Update the file in 'src' directory and do a prebuild to regenerate this file.-->
+<!--=====================================================================================-->
+
+<!--Copyright 2026 The MathWorks, Inc.-->
+
+<rsccat xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="1.0" locale="en" product="sdrpluginbase" xsi:noNamespaceSchemaLocation="../../resources/schema/msgcat.xsd">
+  <message>
+    <entry key="channelMapping" context="error">"Channel mapping of three channels is invalid. {0}"</entry>
+    <entry key="ConfigureRfBandwidthFail" note="RF is acronym for Radio Frequency" context="error">Failed to set {0} RF bandwidth.</entry>
+    <entry key="ConfigureSamplingFrequencyFail" context="error">Failed to set {0} sampling frequency.</entry>
+    <entry key="PhaseSynchronizationFail" context="error">Failed to perform phase synchronization between channels.</entry>
+    <entry key="MultiChipSynchronizationFail" context="error">Failed to perform multichip synchronization of device.</entry>
+    <entry key="getHostInstDir_MissingDirectory" context="error">The libad9361-iio installation directory was not found. Try reinstalling the support package.</entry>
+  </message>
+</rsccat>

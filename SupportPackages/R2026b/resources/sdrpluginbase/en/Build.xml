@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--=====================================================================================-->
+<!--WARNING: This file is auto-generated. Do not edit manually!-->
+<!--Update the file in 'src' directory and do a prebuild to regenerate this file.-->
+<!--=====================================================================================-->
+
+<!--Copyright 2026 The MathWorks, Inc.-->
+
+<rsccat xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="1.0" locale="en" product="sdrpluginbase" xsi:noNamespaceSchemaLocation="../../resources/schema/msgcat.xsd">
+  <message>
+    <entry key="InvalidFolder">
+            Folder ''{0}'' does not exist.
+        </entry>
+    <entry key="InvalidFile">
+            File ''{0}'' does not exist.
+        </entry>
+    <entry key="InvalidSelection">
+            ''{0}'' is not a valid selection for ''{1}''.  Choose one of: {2}.
+        </entry>
+    <entry key="StringRequired">
+            ''{0}'' must be a non-empty string.
+        </entry>
+    <entry key="InvalidIPAddress" note="stringDatatypeUpdate">
+            The IP address must be specified as ''N.N.N.N'', where N is a numeric character vector between 0 and 255.
+        </entry>
+    <entry key="InvalidMACAddress" note="stringDatatypeUpdate">
+            The MAC address must be specified as ''NN-NN-NN-NN-NN-NN'', where N is a hexadecimal character vector between 0 and F.
+        </entry>
+    <entry key="ValueOutOfRange">
+            The value ''{0}'' for parameter ''{1}'' is out of range.\n
+            Minimum: {2}\n
+            Maximum: {3}\n
+        </entry>
+    <entry key="InvalidNumChannels">
+            The value ''{0}'' for parameter ''NumChannels'' is invalid.\n
+            Valid values are: {1}\n
+        </entry>
+    <entry key="InvalidChannelMapping">
+            The value ''{0}'' for parameter ''ChannelMapping'' is invalid.\n
+            Valid values are: 1, 2 or [1,2].\n
+        </entry>
+    <entry key="UnsupportedOS">
+            Current platform is unsupported.
+        </entry>
+  </message>
+</rsccat>

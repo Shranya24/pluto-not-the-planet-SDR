@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--=====================================================================================-->
+<!--WARNING: This file is auto-generated. Do not edit manually!-->
+<!--Update the file in 'src' directory and do a prebuild to regenerate this file.-->
+<!--=====================================================================================-->
+
+<!--Copyright 2026 The MathWorks, Inc.-->
+
+<rsccat xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="1.0" locale="en" product="sdrpluginbase" xsi:noNamespaceSchemaLocation="../../resources/schema/msgcat.xsd">
+  <message>
+    <entry key="rxHeaderTitle" context="uistring">E3xx Receiver</entry>
+    <entry key="rxHeaderText" context="uistring">Receive data from an E3xx.</entry>
+    <entry key="txHeaderTitle" context="uistring">E3xx Transmitter</entry>
+    <entry key="txHeaderText" context="uistring">Transmit data using an E3xx.</entry>
+    <entry key="IPRepositoryADINotFound"><![CDATA[<br/><br/>To enable this IP repository, run
+        <a href="matlab:setupusrpe3xxrepositories()">setupusrpe3xxrepositories</a>.
+        <br/><br/><b>NOTE</b>: This may take a few minutes to complete.
+        ]]></entry>
+  </message>
+</rsccat>

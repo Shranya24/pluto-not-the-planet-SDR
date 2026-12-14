@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--=====================================================================================-->
+<!--WARNING: This file is auto-generated. Do not edit manually!-->
+<!--Update the file in 'src' directory and do a prebuild to regenerate this file.-->
+<!--=====================================================================================-->
+
+<!--Copyright 2026 The MathWorks, Inc.-->
+
+<rsccat xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="1.0" locale="en" product="sdrpluginbase" xsi:noNamespaceSchemaLocation="../../resources/schema/msgcat.xsd">
+  <message>
+    <entry key="BadArch">This support package does not support the platform ''{0}''.</entry>
+    <entry key="ResourceRegFailed">Resource catalog registry failed.</entry>
+    <entry key="setupzynqradiorepositories_success">HDL IP Core repositories for Xilinx Zynq-Based \nFMCOMMS2/3/4/5 and ADI RF SOM radios have been set up successfully.\n</entry>
+    <entry key="setupzynqradiorepositories_hdlsetuptoolpath_error">Environment variable ''XILINX_VIVADO'' is not set. Use hdlsetuptoolpath(''ToolName'',TOOLNAME,''ToolPath'',TOOLPATH) to set up the Vivado tool path and environment variable.</entry>
+    <entry key="setupusrpe3xxrepositories_success">HDL IP Core repositories for USRP Embedded Based \nE310 and E312 radios have been set up successfully.\n</entry>
+    <entry key="setupusrpe3xxrepositories_hdlsetuptoolpath_error">Environment variable ''XILINX_VIVADO'' is not set. Use hdlsetuptoolpath(''ToolName'',TOOLNAME,''ToolPath'',TOOLPATH) to set up the Vivado tool path and environment variable.</entry>
+  </message>
+</rsccat>

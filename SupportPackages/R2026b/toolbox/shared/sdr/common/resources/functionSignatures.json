@@ -1,0 +1,26 @@
+{
+    "findsdr":
+    {
+        "inputs":
+        [
+            {"mutuallyExclusiveGroup":
+             [
+                 [
+                     {"name":"SDRType","kind":"namevalue", "type":["char", "choices={'All','USRP','PLUTO'}"], "default":"'All'"},
+                     {"name":"StatusType","kind":"namevalue", "type":["char", "choices={'SDRList','TxAvailable','RxAvailable','TxRxAvailable','DetailedStatus'}"], "default":"'SDRList'"},
+                     {"name":"Address","kind":"namevalue","type":["string","char"]}
+                 ],
+                 [
+                     {"name":"SDRType","kind":"namevalue", "type":["char", "choices={'RTLSDR'}"]},
+                     {"name":"StatusType","kind":"namevalue", "type":["char", "choices={'SDRList','RxAvailable','DetailedStatus'}"], "default":"'SDRList'"},
+                     {"name":"Address","kind":"namevalue","type":["string","char"]}
+                 ]
+             ]
+            }
+        ],
+        "outputs":
+        [
+            {"name":"radios", "type":"table"}
+        ]
+    }
+}

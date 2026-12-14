@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--=====================================================================================-->
+<!--WARNING: This file is auto-generated. Do not edit manually!-->
+<!--Update the file in 'src' directory and do a prebuild to regenerate this file.-->
+<!--=====================================================================================-->
+
+<!--Copyright 2026 The MathWorks, Inc.-->
+
+<rsccat xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="1.0" locale="en" product="sdrpluginbase" xsi:noNamespaceSchemaLocation="../../resources/schema/msgcat.xsd">
+  <message>
+    <entry key="FunctionNotFoundSdrf"><![CDATA[
+        Unable to find "{0}". Open 'Home > Add-Ons > Check for Updates > Hardware
+        Support Packages' to install the SoC Blockset™ Support Package for AMD FPGA
+        and SoC Devices.
+        ]]></entry>
+  </message>
+</rsccat>
